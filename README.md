@@ -8,7 +8,7 @@
 
 ---
 
-# 📌 Project Overview
+## 📌 Project Overview
 
 This project is a **Parallel Text Processing System** built using Python that efficiently processes large text datasets using **multi-core parallel execution**.
 
@@ -23,7 +23,7 @@ The system allows users to:
 
 ---
 
-# ⚙️ Features Implemented
+## ⚙️ Features Implemented
 
 ### 🔹 File Handling
 
@@ -77,7 +77,7 @@ The system allows users to:
 
 ---
 
-# ⚡ Parallel Processing Logic
+## ⚡ Parallel Processing Logic
 
 The system uses:
 
@@ -92,7 +92,7 @@ Large dataset → faster
 
 ---
 
-# 🧠 Sentiment Analysis Implementation
+## 🧠 Sentiment Analysis Implementation
 
 Rule-based approach:
 
@@ -103,7 +103,7 @@ Final Score = Positive Count - Negative Count
 
 ---
 
-# 📊 Dataset Details
+## 📊 Dataset Details
 
 * TXT / CSV / Excel files
 * Large generated datasets (50K+ records)
@@ -111,7 +111,7 @@ Final Score = Positive Count - Negative Count
 
 ---
 
-# ⏱️ Performance Comparison
+## ⏱️ Performance Comparison
 
 Shows:
 
@@ -122,7 +122,7 @@ Shows:
 
 ---
 
-# ⚠️ Edge Cases Handled
+## ⚠️ Edge Cases Handled
 
 * Empty input
 * Invalid files
@@ -133,7 +133,7 @@ Shows:
 
 ---
 
-# 🧩 Implementation Approach
+## 🧩 Implementation Approach
 
 * `app.py` → UI
 * `processor.py` → logic
@@ -141,7 +141,7 @@ Shows:
 
 ---
 
-# 🏃 Steps to Run
+## 🏃 Steps to Run
 
 git clone https://github.com/JEEVA424/PYTHON-PARALLEL-TEXT-HANDLING-PROCESSOR.git
 
@@ -153,7 +153,7 @@ python -m streamlit run app.py
 
 ---
 
-# 🎯 Conclusion
+## 🎯 Conclusion
 
 * Parallel processing improves performance
 * Handles large datasets efficiently
@@ -161,20 +161,20 @@ python -m streamlit run app.py
 
 ---
 
-# 👨‍💻 Author
+## 👨‍💻 Author
 
 Jeeva M
 https://github.com/JEEVA424
 
 ---
 
-# 📜 License
+## 📜 License
 
 Educational and research use
 
 ---
 
-# ⭐ Final Note
+## ⭐ Final Note
 
 Complete end-to-end system combining:
 
